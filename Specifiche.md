@@ -50,6 +50,8 @@ DELETE   devices/delete/all		elimina tutti
 POST magic				salva sul server la nuova magic password
 GET magic				riceve dal server la magic password aggiornata
 
+GET session                             verifica la sessione corrente
+
 
 GET vault/sync				scarica il blocco cassaforte
 PUT vault/sync				modifica il blocco cassaforte
