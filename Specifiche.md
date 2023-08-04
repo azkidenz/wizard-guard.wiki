@@ -56,18 +56,6 @@ GET session                             verifica la sessione corrente
 GET vault/sync				scarica il blocco cassaforte
 PUT vault/sync				modifica il blocco cassaforte
 
-POST vault/login/new			creazione nuovo login
-PUT vault/login/edit			modifica
-DELETE vault/login/delete		eliminazione
-
-
-POST vault/paymentCards/new	creazione nuova carta
-PUT vault/paymentCards/edit			modifica
-DELETE vault/paymentCards/delete		eliminazione
-
-POST vault/secureNotes/new	creazione nuova nota
-PUT vault/secureNotes/edit			modifica
-DELETE vault/secureNotes/delete		eliminazione
-
-
-
+POST vault/new			creazione nuovo elemento vault
+PUT vault/edit			modifica
+DELETE vault/delete		eliminazione
