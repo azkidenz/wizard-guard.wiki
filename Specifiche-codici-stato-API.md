@@ -1,9 +1,17 @@
-`{[1-9][0-9]}{[0-9][0-9]}{[01]}`
-* Primo gruppo a sx: numero sequenziale che identifica la procedura o la pagina coinvolta
-* Secondo gruppo: numero sequenziale che identifica il campo o la singola procedura
-* Terzo gruppo: 0 per success 1 un error
+#### `{[1-9]}{[0-9]}{[0-9]}{[01]}` ---> `(a)(b)(c)(d)`
 
-### Codes
-* Registrazione (1)
-  * `111` -> registrazione non riuscita
-  * `110` -> registrazione riuscita
+***
+
+* `(a)`: ambito generale coinvolto (sequenziale)
+  * `1`: generale
+  * `2`: login/registrazione/cambio password ecc.
+  * `3`: cassaforte
+* `(b)`: ambito specifico (sequenziale)
+  * `(a)2`:
+    * `0`: registrazione
+    * `1`: login
+    * `2`: cambio password
+* `(c)`: errore specifico (sequenziale)
+* `(d)`: flag di stato (success):
+  * `0`: success
+  * `1`: error
