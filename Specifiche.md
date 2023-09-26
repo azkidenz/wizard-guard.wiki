@@ -29,45 +29,35 @@ POST 	user/signup			registrazione
 POST 	user/signup/verify		verifica mail registrazione
 
 POST user/signin			login
-POST user/logout			logout
+POST user/signout			logout
 
 GET user/profile			info profilo
-PUT user/profile/edit			modifica profilo
+PUT user/profile		modifica profilo
 
 POST user/delete			richiesta eliminazione utente ( mail)
 DELETE user/delete/verify		verifica e eliminazione utente		
 
-POST user/password/reset		richiesta cambio password (manda mail)
+POST user/password/reset	richiesta cambio password (manda mail)
 PUT user/password/edit		verifica e cambio password
 
 	
-POST devices/enroll			registrazione nuovo Device
-PUT devices/edit			abilita/disabilita device
-DELETE   devices/delete		elimina un device
-DELETE   devices/delete/all		elimina tutti
-
+GET sessions    con opzione current true or false per sessione corrente o meno (device, client, type, id)
+DELETE   sessions/one	elimina un device (id
+DELETE   sessions	elimina tutti (current option)
 
 POST magic				salva sul server la nuova magic password
 GET magic				riceve dal server la magic password aggiornata
 
-GET session                             verifica la sessione corrente
+GET vault		scarica in blocco cassaforte (id, value, timestamp)
+POST vault         carica (array di elementi (value, timestamp) e crea e risposta stesso ordine array di id
+PUT vault          carica (array di elementi (id, value, timestamp) e modifica
+
+PUT vault/one			modifica il singolo elemento {value, timestamp}
+DELETE vault/one     elimina singolo elemento
+POST vault/one
+DELETE vault                    elimina più elemeti (array di id)
 
 
-GET vault/sync				scarica il blocco cassaforte
-PUT vault/sync				modifica il blocco cassaforte
-
-POST vault/login/new			creazione nuovo login
-PUT vault/login/edit			modifica
-DELETE vault/login/delete		eliminazione
-
-
-POST vault/paymentCards/new	creazione nuova carta
-PUT vault/paymentCards/edit			modifica
-DELETE vault/paymentCards/delete		eliminazione
-
-POST vault/secureNotes/new	creazione nuova nota
-PUT vault/secureNotes/edit			modifica
-DELETE vault/secureNotes/delete		eliminazione
 
 
 
