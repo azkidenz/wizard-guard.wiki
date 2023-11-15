@@ -1,4 +1,4 @@
-Si riportano i comandi per compilare le risorse del frontend per creare la versione di produzione.
+Below are the commands to compile frontend resources using Browserify to create the production version of WizardGuard.
 
 node_modules\.bin\browserify src\bootstrap.src.js > ..\frontend\js\bootstrap.js \
 node_modules\.bin\browserify src\crypto.src.js > ..\frontend\js\crypto.js \
